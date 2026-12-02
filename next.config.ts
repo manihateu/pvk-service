@@ -1,16 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "static.tildacdn.com" },
+      { protocol: "https", hostname: "thb.tildacdn.com" },
+      { protocol: "https", hostname: "pvk-service.com" },
+    ],
   },
 };
 
