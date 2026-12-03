@@ -1,24 +1,30 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+const inter = Inter({
   subsets: ["latin", "cyrillic"],
+  variable: "--font-inter",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
   title: "ПВК-Сервис — Инженерные системы",
   description:
-    "Проектирование, монтаж и обслуживание систем вентиляции, отопления, водоснабжения, водоотведения и автоматизации.",
+    "Проектирование, монтаж и обслуживание систем вентиляции, отопления, водоснабжения, водоотведения и автоматизации. Работаем с 2014 года.",
+  openGraph: {
+    title: "ПВК-Сервис — Инженерные системы",
+    description:
+      "Инженерное комьюнити, проверенное временем. 900+ объектов под ключ.",
+    type: "website",
+    locale: "ru_RU",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="ru" className={`${manrope.variable} h-full`}>
-      <body className="min-h-full bg-[#041126] text-[#f4f7fb] antialiased">
-        {children}
-      </body>
+    <html lang="ru" className={`${inter.variable} h-full`}>
+      <body className="min-h-full">{children}</body>
     </html>
   );
 }

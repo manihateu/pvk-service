@@ -1,66 +1,118 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #071a33;
-  --bg-deep: #041126;
-  --fg: #f4f7fb;
-  --muted: #9eb0c7;
-  --line: rgba(244, 247, 251, 0.12);
-  --line-strong: rgba(244, 247, 251, 0.28);
-  --primary: #fe9000;
-  --primary-rgb: 254, 144, 0;
-  --secondary: #052858;
-  --secondary-rgb: 5, 40, 88;
+  --canvas: #ffffff;
+  --parchment: #f5f5f7;
+  --pearl: #fafafc;
+  --ink: #1d1d1f;
+  --ink-muted: #6e6e73;
+  --ink-faint: #86868b;
+  --hairline: rgba(0, 0, 0, 0.08);
+  --accent: #0066cc;
+  --accent-hover: #0071e3;
+  --accent-dark: #2997ff;
+  --tile-dark: #161617;
+  --tile-dark-2: #1d1d1f;
 }
 
 @theme inline {
-  --color-background: var(--bg);
-  --color-foreground: var(--fg);
-  --color-muted: var(--muted);
-  --color-line: var(--line);
-  --color-primary: var(--primary);
-  --color-secondary: var(--secondary);
-  --font-sans: var(--font-manrope);
+  --color-canvas: var(--canvas);
+  --color-parchment: var(--parchment);
+  --color-pearl: var(--pearl);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-faint: var(--ink-faint);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-dark: var(--accent-dark);
+  --color-tile-dark: var(--tile-dark);
+  --color-tile-dark-2: var(--tile-dark-2);
+  --font-sans: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
 }
 
 html {
-  background: var(--bg-deep);
+  scroll-behavior: smooth;
+  background: var(--canvas);
 }
 
 body {
-  background: var(--bg-deep);
-  color: var(--fg);
-  font-family: var(--font-manrope), system-ui, sans-serif;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: var(--primary);
-  color: #041126;
+  background: rgba(0, 102, 204, 0.16);
+  color: var(--ink);
 }
 
-.grid-bg {
-  background-image:
-    linear-gradient(to right, rgba(244, 247, 251, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(244, 247, 251, 0.045) 1px, transparent 1px);
-  background-size: 80px 80px;
+@utility container-apple {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
 }
 
-.noise::before {
+@utility container-wide {
+  width: min(1440px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+@utility hairline-b {
+  border-bottom: 1px solid var(--hairline);
+}
+
+@utility hairline-t {
+  border-top: 1px solid var(--hairline);
+}
+
+.hero-title {
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4.8vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+.section-lead {
+  font-size: clamp(1.0625rem, 2vw, 1.5rem);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+.glass-nav {
+  background: rgba(245, 245, 247, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+.product-shadow {
+  box-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0;
+}
+
+.grain::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
   opacity: 0.04;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }

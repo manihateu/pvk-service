@@ -1,74 +1,126 @@
-export const slides = [
+export const navItems = [
+  { label: "Услуги", href: "#services" },
+  { label: "Проекты", href: "#projects" },
+  { label: "Почему мы", href: "#advantages" },
+  { label: "Контакты", href: "#contact" },
+];
+
+export const hero = {
+  eyebrow: "Инженерное комьюнити, проверенное временем",
+  title: "Инженерные системы для объектов любой сложности.",
+  lead:
+    "Проектирование, монтаж и обслуживание вентиляции, отопления, водоснабжения, водоотведения и автоматизации.",
+  primaryCta: { label: "Получить консультацию", href: "#contact" },
+  secondaryCta: { label: "Смотреть услуги", href: "#services" },
+  image:
+    "https://static.tildacdn.com/tild3162-6332-4930-b965-316131396263/air-conditioning-of-.jpg",
+};
+
+export const stats = [
+  { value: "10 лет", label: "успешной работы с 2014 года" },
+  { value: "900+", label: "объектов сдано под ключ" },
+  { value: "118", label: "госконтрактов выполнено" },
+  { value: "60 мин", label: "срочный выезд на объект" },
+];
+
+export const services = [
   {
-    id: "01",
-    eyebrow: "Инженерный сервис",
-    title: "Проектирование и монтаж инженерных систем",
+    title: "Вентиляция",
     description:
-      "Системы вентиляции, отопления, водоснабжения, водоотведения и автоматизации для объектов любой сложности.",
-    cta: { label: "Получить консультацию", href: "#contact" },
-    stats: [
-      { value: "10+", label: "лет работы" },
-      { value: "900+", label: "объектов под ключ" },
-      { value: "60 мин", label: "срочный выезд" },
-    ],
+      "Монтаж и обслуживание систем вентиляции на объектах любого назначения.",
+    image:
+      "https://static.tildacdn.com/tild6231-3532-4466-b931-383731653863/a-modern-and-industr.jpg",
   },
   {
-    id: "02",
-    eyebrow: "Услуги",
-    title: "Полный цикл работ под ключ",
+    title: "Кондиционирование",
     description:
-      "От проектирования и монтажа до пусконаладки, технического надзора и сервисного сопровождения.",
-    cta: { label: "Смотреть проекты", href: "#slide-2" },
-    background: "https://static.tildacdn.com/tild3162-6332-4930-b965-316131396263/air-conditioning-of-.jpg",
-    list: [
-      "Вентиляция и кондиционирование",
-      "Отопление и водоснабжение",
-      "Увлажнение и автоматизация",
-    ],
+      "Системы кондиционирования для коммерческих, промышленных и жилых объектов.",
+    image:
+      "https://static.tildacdn.com/tild3162-6332-4930-b965-316131396263/air-conditioning-of-.jpg",
   },
   {
-    id: "03",
-    eyebrow: "Проекты",
-    title: "Надежные решения для бизнеса и госсектора",
+    title: "Отопление",
     description:
-      "Реализовали проекты по всей России — от Новосибирска до Ростова-на-Дону. Работаем с частными и государственными объектами.",
-    cta: { label: "Связаться", href: "#contact" },
-    background: "https://static.tildacdn.com/tild3933-3863-4239-a139-313636616562/Frame_4107.jpg",
-    stats: [
-      { value: "118", label: "госконтрактов" },
-      { value: "1 млрд ₽", label: "сумма контрактов" },
-      { value: "5 лет", label: "расширенная гарантия" },
-    ],
+      "Комплексные системы отопления предприятий и жилых помещений.",
+    image:
+      "https://static.tildacdn.com/tild3933-3863-4239-a139-313636616562/Frame_4107.jpg",
   },
   {
-    id: "04",
-    eyebrow: "Почему мы",
-    title: "Инженеры, которым доверяют",
+    title: "Водоснабжение и водоотведение",
     description:
-      "Лицензии СРО и МЧС, аккредитованные специалисты, профессиональное оборудование Hilti и Rothenberger, прозрачная смета и договор.",
-    cta: { label: "Получить консультацию", href: "#contact" },
-    background: "https://static.tildacdn.com/tild6231-3532-4466-b931-383731653863/a-modern-and-industr.jpg",
-    list: [
-      "Профессиональные инженеры",
-      "Гарантия 12 месяцев по договору",
-      "Цены ниже конкурентов",
-    ],
+      "Проектирование и монтаж систем водоснабжения и канализации под ключ.",
+    image:
+      "https://static.tildacdn.com/tild6264-3666-4065-a465-623537366637/yo.jpg",
   },
   {
-    id: "05",
-    eyebrow: "Контакты",
-    title: "Получите бесплатную консультацию",
+    title: "Увлажнение",
     description:
-      "Свяжемся с вами в течение 10 минут и проконсультируем по всем вопросам вашего объекта.",
-    cta: { label: "Позвонить", href: "tel:+79372753785" },
-    contacts: {
-      phone: "8 (937) 275 37-85",
-      phoneHref: "tel:+79372753785",
-      email: "pvk-service@yandex.ru",
-      address: "г. Ульяновск, пр. Ленинского Комсомола д.4",
-      hours: "Пн.-Пт.: 8:00-17:00",
-    },
+      "Промышленные и коммерческие системы увлажнения с точной настройкой параметров.",
+    image:
+      "https://static.tildacdn.com/tild6131-3137-4663-a662-663632613531/mak.jpg",
+  },
+  {
+    title: "Автоматизация",
+    description:
+      "Системы автоматизации и диспетчеризации инженерной инфраструктуры.",
+    image:
+      "https://static.tildacdn.com/tild6238-3464-4533-b036-303933373664/csm_Fo.jpg",
   },
 ];
 
-export type SlideData = (typeof slides)[number];
+export const advantages = [
+  {
+    title: "Профессиональные инженеры",
+    text: "Работают только квалифицированные специалисты с профильной аккредитацией.",
+  },
+  {
+    title: "Лицензии СРО и МЧС",
+    text: "Действующие лицензии и аккредитованные в НОК специалисты.",
+  },
+  {
+    title: "Гарантия по договору",
+    text: "Даем гарантию 12 месяцев, а при работе с нами — расширенную до 5 лет.",
+  },
+  {
+    title: "Прозрачная смета",
+    text: "Предлагаем цены ниже конкурентов и сотрудничаем с ведущими производителями.",
+  },
+];
+
+export const projects = [
+  {
+    title: "Вентиляция",
+    href: "https://pvk-service.com/project-ventilyatsiya",
+    image:
+      "https://static.tildacdn.com/tild3162-6332-4930-b965-316131396263/air-conditioning-of-.jpg",
+  },
+  {
+    title: "Кондиционирование",
+    href: "https://pvk-service.com/project-konditsionirovaniye",
+    image:
+      "https://static.tildacdn.com/tild3933-3863-4239-a139-313636616562/Frame_4107.jpg",
+  },
+  {
+    title: "Отопление",
+    href: "https://pvk-service.com/project-otopleniye",
+    image:
+      "https://static.tildacdn.com/tild6231-3532-4466-b931-383731653863/a-modern-and-industr.jpg",
+  },
+  {
+    title: "Водоснабжение",
+    href: "https://pvk-service.com/project-vodosnabzheniye",
+    image:
+      "https://static.tildacdn.com/tild6264-3666-4065-a465-623537366637/yo.jpg",
+  },
+];
+
+export const contacts = {
+  phone: "8 (937) 275 37-85",
+  phoneHref: "tel:+79372753785",
+  email: "pvk-service@yandex.ru",
+  address: "г. Ульяновск, пр. Ленинского Комсомола д.4",
+  hours: "Пн.-Пт.: 8:00-17:00",
+  company: 'ООО "ПВК-СЕРВИС"',
+  ogrn: "1147328000082",
+  inn: "7328076589",
+};
