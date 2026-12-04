@@ -1,6 +1,7 @@
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
-import { Stats } from "@/components/Stats";
+import { Team } from "@/components/Team";
+import { VentAssembly } from "@/components/VentAssembly";
 import { Services } from "@/components/Services";
 import { AdvantageSection } from "@/components/AdvantageSection";
 import { Projects } from "@/components/Projects";
@@ -13,7 +14,8 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <Stats />
+        <Team />
+        <VentAssembly />
         <Services />
         <AdvantageSection />
         <Projects />
