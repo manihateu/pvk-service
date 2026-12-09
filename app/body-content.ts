@@ -54,46 +54,22 @@ export const bodyHtml = `
   <figure class="tc a">
     <div class="tf">
       <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&h=700&fit=crop&crop=faces,entropy&auto=format&q=75" alt="Инженеры за проектированием системы вентиляции" loading="lazy">
-      <div class="tn">01</div>
-      <div class="tt">ПРОЕКТ</div>
     </div>
-    <figcaption>
-      <b>Проектный отдел</b>
-      <span>расчёт и чертежи</span>
-    </figcaption>
   </figure>
   <figure class="tc b">
     <div class="tf">
       <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&h=700&fit=crop&auto=format&q=75" alt="Команда ПВК-Сервис на рабочем совещании" loading="lazy">
-      <div class="tn">02</div>
-      <div class="tt">КОМАНДА</div>
     </div>
-    <figcaption>
-      <b>Инженерная группа</b>
-      <span>решения по объекту</span>
-    </figcaption>
   </figure>
   <figure class="tc c">
     <div class="tf">
       <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=900&h=700&fit=crop&auto=format&q=75" alt="Специалист за настройкой системы" loading="lazy">
-      <div class="tn">03</div>
-      <div class="tt">ПНР</div>
     </div>
-    <figcaption>
-      <b>Пусконаладка</b>
-      <span>настройка и запуск</span>
-    </figcaption>
   </figure>
   <figure class="tc d">
     <div class="tf">
       <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=900&h=700&fit=crop&auto=format&q=75" alt="Работа с документацией и расчётами" loading="lazy">
-      <div class="tn">04</div>
-      <div class="tt">ОФИС</div>
     </div>
-    <figcaption>
-      <b>Координация</b>
-      <span>на связи с объектом</span>
-    </figcaption>
   </figure>
 </div>
 <div class="tm-strip">
