@@ -150,7 +150,8 @@ svg text{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:13px;le
 /* ===== team / employees ===== */
 .tm{padding-top:64px;padding-bottom:0;overflow:hidden}
 .tm .ey{font:600 13px var(--m);letter-spacing:.14em;text-transform:uppercase;color:#666;margin-bottom:18px}
-.tm h2 em{color:var(--y);font-style:normal}
+.tm h2{color:var(--k)}
+.tm h2 em{color:var(--on);background:var(--y);padding:0 .08em;font-style:normal;-webkit-text-stroke:0}
 .tm-head{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:34px}
 .tm-lead{font-size:20px;font-weight:500;max-width:38ch;color:var(--k);justify-self:end;line-height:1.45;border-left:4px solid var(--y);padding-left:18px}
 .tg{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:280px 280px;gap:14px;
