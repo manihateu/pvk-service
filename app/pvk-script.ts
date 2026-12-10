@@ -111,7 +111,7 @@ var CKL='Записываем в акт';var T=/*TD*/[['ЛПУ и лаборат
 ['Образовательные','Классу нужен свежий воздух при полной загрузке и тишина.','шум и воздухообмен при полной посадке','schools'],
 ['Храмы','Свечи и ладан дают копоть. Отводим её, не трогая росписи.','тягу и отсутствие сквозняков у икон','temples'],
 ['Воздушное отопление','Прогреть большой объём без труб и батарей.','равномерный прогрев по зонам','heating']];T.forEach(function(t,i){t[4]=t[4]||'';});
-var sl=$('#sl');sl.innerHTML=T.map(function(t,i){var n=(i<9?'0':'')+(i+1);return '<a class="sr sr-link" href="/'+t[3]+'/" data-promo-link><div class="sr-row"><i>'+n+'</i><span>'+t[0]+'</span><b>↗</b></div><div class="sd sr-teaser"><div class="ld">'+t[1]+'</div><div class="ck"><b>Записываем в акт</b>'+t[2]+'</div></div></a>'}).join('');
+var sl=$('#sl');sl.innerHTML=T.map(function(t,i){var n=(i<9?'0':'')+(i+1);return '<a class="sr sr-link" href="/'+t[3]+'/" data-promo-link><div class="sr-row"><i>'+n+'</i><span>'+t[0]+'</span><b>↗</b></div></a>'}).join('');
 })();
 
 }
