@@ -28,6 +28,8 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;curso
 .bt:hover{transform:translate(-4px,-4px);box-shadow:6px 6px 0 var(--k)}.bt.k:hover{box-shadow:6px 6px 0 var(--o)}
 .scn{position:relative;margin-right:-60px;margin-left:20px}
 .scn svg{display:block;width:100%;height:auto;overflow:visible}
+#lottie-hero{width:100%;max-width:560px;aspect-ratio:1/1;margin:0 auto}
+#lottie-hero svg{display:block;width:100%!important;height:100%!important;overflow:visible}
 /* tape */
 .tapes{position:relative;height:150px;overflow:hidden;margin-top:-10px}
 .tape{position:absolute;left:-5%;right:-5%;white-space:nowrap;overflow:hidden;font:900 34px/1 var(--f);text-transform:uppercase;padding:14px 0;border-block:4px solid var(--k)}

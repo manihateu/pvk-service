@@ -9,7 +9,7 @@ export const bodyHtml = `
 <div><h1 class="u"><span class="l"><i>Сдаём</i></span><span class="l"><i>только с</i></span><span class="l"><i><span class="y">актом.</span></i></span></h1>
 <p class="sub">Проектируем, монтируем, запускаем и обслуживаем вентиляцию для больниц, школ, бассейнов, ЦОДов и производств. Объект принимаем только после пуска и испытаний, а под актом стоят подписи конкретных людей.</p>
 <div class="cta"><a class="bt k" href="#build">Как сдаём объект ↓</a><a class="bt y" href="tel:+79372753785">Позвонить</a></div></div>
-<div class="scn"><svg id="hs" viewBox="-340 -350 760 760" role="img" aria-label="Система вентиляции здания"></svg></div>
+<div class="scn"><div id="lottie-hero" role="img" aria-label="Система вентиляции здания"></div></div>
 </div></div>
 <div class="tapes"><div class="tape a"><span id="t1"></span></div><div class="tape b2"><span id="t2"></span></div></div>
 </section>
