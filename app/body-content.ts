@@ -136,24 +136,20 @@ export const bodyHtml = `
 <div class="tg">
   <figure class="tc a">
     <div class="tf">
-      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&h=700&fit=crop&auto=format&q=75" alt="Монтаж инженерных систем на объекте" loading="lazy">
+      <img src="/team-person-at-pc.jpeg" alt="Монтаж инженерных систем на объекте" loading="lazy">
     </div>
   </figure>
   <figure class="tc b">
     <div class="tf">
-      <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=900&h=700&fit=crop&auto=format&q=75" alt="Инженер за работой с оборудованием" loading="lazy">
+      <img src="/team-plan.jpeg" alt="Инженер за работой с оборудованием" loading="lazy">
     </div>
   </figure>
   <figure class="tc c">
     <div class="tf">
-      <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=900&h=700&fit=crop&auto=format&q=75" alt="Монтаж вентиляционного оборудования" loading="lazy">
+      <img src="/team-plan-on-desk.jpeg" alt="Монтаж вентиляционного оборудования" loading="lazy">
     </div>
   </figure>
-  <figure class="tc d">
-    <div class="tf">
-      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&h=700&fit=crop&auto=format&q=75" alt="Работа с проектной документацией" loading="lazy">
-    </div>
-  </figure>
+  
 </div>
 <div class="tm-strip">
   <span class="tm-strip-a">СВОИ ЛЮДИ НА КАЖДОМ ЭТАПЕ</span>
