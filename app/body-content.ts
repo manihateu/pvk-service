@@ -6,11 +6,10 @@ export const bodyHtml = `
 
 <main id="top">
 <section class="hero"><div class="w"><div class="hg">
-<div><div class="ey" style="font:600 13px var(--m);letter-spacing:.14em;text-transform:uppercase;color:#666;margin-bottom:18px">[ вентиляция для жилых домов ]</div><h1 class="u"><span class="l"><i>Вентиляция</i></span><span class="l"><i>для <span class="y">жилого</span></i></span><span class="l"><i>дома.</i></span></h1>
-<p class="sub">Проектируем, монтируем и запускаем вентиляцию в многоквартирных домах — включая паркинги и жилые этажи. Сдаём объект только после пусконаладки и испытаний, с актом и подписями ответственных.</p>
-<div class="cta"><a class="bt k" href="#build">Как мы работаем ↓</a><a class="bt y" href="tel:+79372753785">Позвонить</a></div></div>
-<svg id="hs" viewBox="-340 -350 760 760" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none"></svg>
-<div class="scn hero-photo"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&h=900&fit=crop&auto=format&q=75" alt="Многоквартирный жилой дом" loading="eager" fetchpriority="high"></div>
+<div><h1 class="u"><span class="l"><i>Сдаём</i></span><span class="l"><i>только с</i></span><span class="l"><i><span class="y">актом.</span></i></span></h1>
+<p class="sub">Проектируем, монтируем, запускаем и обслуживаем вентиляцию для больниц, школ, бассейнов, ЦОДов и производств. Объект принимаем только после пуска и испытаний, а под актом стоят подписи конкретных людей.</p>
+<div class="cta"><a class="bt k" href="#build">Как сдаём объект ↓</a><a class="bt y" href="tel:+79372753785">Позвонить</a></div></div>
+<div class="scn"><svg id="hs" viewBox="-340 -350 760 760" role="img" aria-label="Система вентиляции здания"></svg></div>
 </div></div>
 <div class="tapes"><div class="tape a"><span id="t1"></span></div><div class="tape b2"><span id="t2"></span></div></div>
 </section>
