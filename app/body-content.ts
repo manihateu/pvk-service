@@ -1,7 +1,7 @@
 export const bodyHtml = `
 <div class="cur" id="cur"></div>
 <header class="hd"><div class="w"><a class="logo" href="#top">ПВК-СЕРВИС</a>
-<nav class="nav"><a href="#about">Кто мы</a><a href="#build">Как работаем</a><a href="#clients">Клиенты</a><a href="#responsible">Ответственные</a><a href="#systems">Объекты</a><a href="#objects">Фото</a><a href="#contact">Связь</a></nav>
+<nav class="nav"><a href="#build" data-slide="0">Кто мы</a><a href="#build" data-slide="1">Как работаем</a><a href="#build" data-slide="2">Клиенты</a><a href="#build" data-slide="3">Ответственные</a><a href="#systems">Объекты</a><a href="#objects">Фото</a><a href="#contact">Связь</a></nav>
 <a class="tel" href="tel:+79372753785">8 (937) 275-37-85</a></div></header>
 
 <main id="top">
@@ -14,87 +14,70 @@ export const bodyHtml = `
 <div class="tapes"><div class="tape a"><span id="t1"></span></div><div class="tape b2"><span id="t2"></span></div></div>
 </section>
 
-<section class="sec about" id="about"><div class="w">
-<div class="about-grid">
-  <div class="about-copy">
-    <div class="ey">[ кто мы такие ]</div>
-    <h2 class="u">Кто мы <em>такие</em></h2>
-    <p class="about-lead">ПВК-Сервис — команда инженеров, монтажников и пусконаладчиков из Ульяновска. С 2007 года проектируем, монтируем и запускаем вентиляцию на объектах, где важны расчёт, ответственность и результат по акту.</p>
-    <div class="about-points">
-      <div class="about-point"><b>С 2007 года</b><span>в вентиляции и инженерных системах</span></div>
-      <div class="about-point"><b>Свой штат</b><span>проектировщики, монтаж, ПНР и сервис</span></div>
-      <div class="about-point"><b>Под подпись</b><span>каждый этап фиксируем ответственным лицом</span></div>
-    </div>
+<section class="pin" id="build"><div class="in">
+<div class="tag">О нас / подход / клиенты / ответственность</div>
+<div class="pl" id="pl">
+
+<div class="st" data-slide="0">
+  <div class="ey">[ кто мы такие ]</div>
+  <div class="n">01</div>
+  <h2 class="u">Кто мы <em>такие</em></h2>
+  <p class="about-lead">ПВК-Сервис — команда инженеров, монтажников и пусконаладчиков из Ульяновска. С 2007 года проектируем, монтируем и запускаем вентиляцию на объектах, где важны расчёт, ответственность и результат по акту.</p>
+  <div class="about-points">
+    <div class="about-point"><b>С 2007 года</b><span>в вентиляции и инженерных системах</span></div>
+    <div class="about-point"><b>Свой штат</b><span>проектировщики, монтаж, ПНР и сервис</span></div>
+    <div class="about-point"><b>Под подпись</b><span>каждый этап фиксируем ответственным лицом</span></div>
   </div>
-  <div class="about-photo">
-    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&h=1200&fit=crop&crop=faces,entropy&auto=format&q=75" alt="Команда ПВК-Сервис" loading="lazy">
-    <div class="about-photo-tag"><span>Команда ПВК-Сервис</span><span>Ульяновск</span></div>
+  <div class="slide-photo"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&h=1200&fit=crop&crop=faces,entropy&auto=format&q=75" alt="Команда ПВК-Сервис" loading="lazy"><div class="slide-photo-tag"><span>Команда ПВК-Сервис</span><span>Ульяновск</span></div></div>
+</div>
+
+<div class="st" data-slide="1">
+  <div class="ey">[ как мы работаем ]</div>
+  <div class="n">02</div>
+  <h2 class="u">Наш <em>подход</em></h2>
+  <p class="approach-lead">Вентиляция — это не комплект оборудования, а система, за которую кто-то отвечает. Поэтому мы ведём объект целиком: от расчёта до подписи в акте и обслуживания после сдачи.</p>
+  <div class="approach-grid">
+    <div class="approach-step"><div class="approach-n">01</div><h3 class="u">Считаем<br>до закупки</h3><p>Начинаем с задачи и расчёта, а не с прайса. Подбираем решение под объект и фиксируем исходные данные до закупки.</p><div class="approach-tag">Основа — расчёт</div></div>
+    <div class="approach-step"><div class="approach-n">02</div><h3 class="u">Монтируем<br>по проекту</h3><p>Работаем по чертежам. Если на объекте всплывает нюанс, согласуем решение с проектировщиком и фиксируем изменение.</p><div class="approach-tag">Без сюрпризов на объекте</div></div>
+    <div class="approach-step"><div class="approach-n">03</div><h3 class="u">Сдаём<br>после пуска</h3><p>Запускаем систему, настраиваем режимы и проводим испытания. Считаем объект сданным только после акта.</p><div class="approach-tag">Результат подтверждён</div></div>
+    <div class="approach-step"><div class="approach-n">04</div><h3 class="u">Остаёмся<br>на связи</h3><p>Помогаем с обслуживанием, сезонной настройкой и вопросами по эксплуатации после сдачи.</p><div class="approach-tag">Сервис после сдачи</div></div>
   </div>
 </div>
-</div></section>
 
-<section class="sec approach" id="build"><div class="w">
-<div class="ey">[ как мы работаем ]</div>
-<h2 class="u">Наш <em>подход</em></h2>
-<p class="approach-lead">Вентиляция — это не комплект оборудования, а система, за которую кто-то отвечает. Поэтому мы ведём объект целиком: от расчёта до подписи в акте и обслуживания после сдачи.</p>
-<div class="approach-grid">
-  <div class="approach-step">
-    <div class="approach-n">01</div>
-    <h3 class="u">Считаем<br>до закупки</h3>
-    <p>Начинаем с задачи и расчёта, а не с прайса. Подбираем решение под объект, согласуем оборудование и фиксируем исходные данные до того, как деньги уходят в железо.</p>
-    <div class="approach-tag">Основа — расчёт</div>
-  </div>
-  <div class="approach-step">
-    <div class="approach-n">02</div>
-    <h3 class="u">Монтируем<br>по проекту</h3>
-    <p>Работаем по чертежам и понятной схеме. Если на объекте всплывает нюанс — не импровизируем молча, а согласуем решение с проектировщиком и фиксируем изменение.</p>
-    <div class="approach-tag">Без сюрпризов на объекте</div>
-  </div>
-  <div class="approach-step">
-    <div class="approach-n">03</div>
-    <h3 class="u">Сдаём<br>после пуска</h3>
-    <p>Запускаем систему, настраиваем режимы и проводим испытания. Считаем объект сданным только когда система реально работает и за это можно подписаться актом.</p>
-    <div class="approach-tag">Результат подтверждён</div>
-  </div>
-  <div class="approach-step">
-    <div class="approach-n">04</div>
-    <h3 class="u">Остаёмся<br>на связи</h3>
-    <p>После сдачи не исчезаем. Помогаем с обслуживанием, сезонной настройкой и вопросами по эксплуатации — чтобы система работала не только в день приёмки.</p>
-    <div class="approach-tag">Сервис после сдачи</div>
-  </div>
-</div>
-</div></section>
-
-<section class="sec clients" id="clients"><div class="w">
-<div class="clients-head">
-  <div>
-    <div class="ey">[ доверие ]</div>
-    <h2 class="u">Кто с нами <em>работает</em></h2>
-    <p class="clients-lead">С нами работают застройщики, управляющие компании, учреждения и промышленные объекты. Ниже — часть клиентов (раздел дополняется).</p>
+<div class="st" data-slide="2">
+  <div class="ey">[ доверие ]</div>
+  <div class="n">03</div>
+  <h2 class="u">Кто с нами <em>работает</em></h2>
+  <p class="clients-lead">С нами работают застройщики, управляющие компании, учреждения и промышленные объекты. Ниже — часть клиентов (раздел дополняется).</p>
+  <div class="clogos">
+    <div class="clogo"><span class="clogo-mark">К1</span><span class="clogo-name">Клиент / логотип</span></div>
+    <div class="clogo"><span class="clogo-mark">К2</span><span class="clogo-name">Клиент / логотип</span></div>
+    <div class="clogo"><span class="clogo-mark">К3</span><span class="clogo-name">Клиент / логотип</span></div>
+    <div class="clogo"><span class="clogo-mark">К4</span><span class="clogo-name">Клиент / логотип</span></div>
+    <div class="clogo"><span class="clogo-mark">К5</span><span class="clogo-name">Клиент / логотип</span></div>
+    <div class="clogo"><span class="clogo-mark">К6</span><span class="clogo-name">Клиент / логотип</span></div>
   </div>
   <a class="bt k clients-reviews" href="https://yandex.ru/maps/" target="_blank" rel="noopener noreferrer">Отзывы на Яндексе ↗</a>
+  <p class="clients-note">* Логотипы и ссылка на отзывы будут уточнены заказчиком.</p>
 </div>
-<div class="clogos">
-  <div class="clogo"><span class="clogo-mark">К1</span><span class="clogo-name">Клиент / логотип</span></div>
-  <div class="clogo"><span class="clogo-mark">К2</span><span class="clogo-name">Клиент / логотип</span></div>
-  <div class="clogo"><span class="clogo-mark">К3</span><span class="clogo-name">Клиент / логотип</span></div>
-  <div class="clogo"><span class="clogo-mark">К4</span><span class="clogo-name">Клиент / логотип</span></div>
-  <div class="clogo"><span class="clogo-mark">К5</span><span class="clogo-name">Клиент / логотип</span></div>
-  <div class="clogo"><span class="clogo-mark">К6</span><span class="clogo-name">Клиент / логотип</span></div>
-</div>
-<p class="clients-note">* Логотипы и ссылка на отзывы будут уточнены заказчиком.</p>
-</div></section>
 
-<section class="sec responsible" id="responsible"><div class="w">
-<div class="ey">[ ответственность ]</div>
-<h2 class="u">Кто отвечает <em>за результат</em></h2>
-<p class="responsible-lead">За каждым этапом стоит конкретный человек. Не «отдел», не «менеджер перезвонит», а специалист, который принимает решение и отвечает за свой участок работ.</p>
-<div class="pg resp-grid">
-<div class="pp resp-card"><div class="pw"><div class="no">1</div><div class="ph resp-icon"><span>ПРОЕКТ</span></div></div><h3 class="u">Проект</h3><p class="ps">Расчёт, техническое решение и комплектация объекта.</p><div class="resp-person"><b>Главный инженер</b><span>отвечает за проект</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
-<div class="pp resp-card"><div class="pw"><div class="no">2</div><div class="ph resp-icon"><span>МОНТАЖ</span></div></div><h3 class="u">Монтаж</h3><p class="ps">Организация работ на площадке и контроль исполнения.</p><div class="resp-person"><b>Руководитель монтажа</b><span>отвечает за монтаж</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
-<div class="pp resp-card"><div class="pw"><div class="no">3</div><div class="ph resp-icon"><span>ПУСК</span></div></div><h3 class="u">Пуск</h3><p class="ps">Настройка, испытания и сдача системы по акту.</p><div class="resp-person"><b>Инженер ПНР</b><span>отвечает за пусконаладку</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
-<div class="pp resp-card"><div class="pw"><div class="no">4</div><div class="ph resp-icon"><span>СЕРВИС</span></div></div><h3 class="u">Сервис</h3><p class="ps">Сопровождение, обслуживание и связь после сдачи.</p><div class="resp-person"><b>Денис Газеев</b><span>руководитель / контакт по проекту</span></div><a class="resp-phone" href="tel:+79372753785">8 (937) 275-37-85</a></div>
-</div></div></section>
+<div class="st" data-slide="3">
+  <div class="ey">[ ответственность ]</div>
+  <div class="n">04</div>
+  <h2 class="u">Кто отвечает <em>за результат</em></h2>
+  <p class="responsible-lead">За каждым этапом стоит конкретный человек. Не «отдел», не «менеджер перезвонит», а специалист, который принимает решение и отвечает за свой участок работ.</p>
+  <div class="resp-list">
+    <div class="resp-row"><b>Проект</b><span>Главный инженер — расчёт, техническое решение и комплектация</span></div>
+    <div class="resp-row"><b>Монтаж</b><span>Руководитель монтажа — организация работ и контроль исполнения</span></div>
+    <div class="resp-row"><b>Пуск</b><span>Инженер ПНР — настройка, испытания и сдача системы по акту</span></div>
+    <div class="resp-row"><b>Сервис</b><span>Денис Газеев — сопровождение после сдачи · <a href="tel:+79372753785">8 (937) 275-37-85</a></span></div>
+  </div>
+</div>
+
+</div>
+<div class="psc"><div id="lottie-scroll" role="img" aria-label="Система вентиляции: этапы работы"></div></div>
+<div class="rail" id="rail"><i></i><i></i><i></i><i></i></div><div class="hintd" id="hintd">Листайте дальше ↓</div>
+</div></section>
 
 <section class="pr"><div class="w"><h2 class="u">Что мы <em>не делаем</em></h2><div class="prg"><div><i>1</i><b>Не закупаем до расчёта</b><p>Оборудование подбираем после того, как посчитана задача.</p></div><div><i>2</i><b>Не импровизируем на объекте</b><p>Отклонения от чертежа согласуем с проектировщиком.</p></div><div><i>3</i><b>Не сдаём без пуска</b><p>Пуск и испытания обязательны для сдачи.</p></div><div><i>4</i><b>Не говорим туманно</b><p>Что делаем, по каким нормам, в какие сроки. Прямо.</p></div></div></div></section>
 

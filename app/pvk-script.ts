@@ -5,25 +5,87 @@ export function initPvk() {
   window.__pvkInit = true;
 
 (function(){
-var $ = function(s,r){return (r||document).querySelector(s)};
+var $ = function(s,r){return (r||document).querySelector(s)}, $$ = function(s,r){return [].slice.call((r||document).querySelectorAll(s))}, clamp = function(v,a,b){return Math.max(a,Math.min(b,v))};
 
 /* ===== hero: Lottie ===== */
 var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches, stat = /[?&]static/.test(location.search);
+var LPATH = '/lottie/Apartment_Building_Ventilation_System_v3.json';
 var container = $('#lottie-hero');
 if (container) {
   import('lottie-web').then(function(mod){
     var lottie = mod.default || mod;
-    return lottie.loadAnimation({
+    var heroAnim = lottie.loadAnimation({
       container: container,
       renderer: 'svg',
       loop: true,
       autoplay: !(reduce || stat),
-      path: '/lottie/Apartment_Building_Ventilation_System_v3.json',
+      path: LPATH,
       rendererSettings: { preserveAspectRatio: 'xMidYMid meet', progressiveLoad: false }
     });
-  }).then(function(anim){
-    if (reduce || stat) anim.goToAndStop(anim.totalFrames - 1, true);
+    var sc = $('#lottie-scroll');
+    var scrollAnim = sc ? lottie.loadAnimation({
+      container: sc,
+      renderer: 'svg',
+      loop: false,
+      autoplay: false,
+      path: LPATH,
+      rendererSettings: { preserveAspectRatio: 'xMidYMid meet', progressiveLoad: false }
+    }) : null;
+    window.__pvkScrollAnim = scrollAnim;
+    return { heroAnim: heroAnim, scrollAnim: scrollAnim };
+  }).then(function(res){
+    if (reduce || stat) {
+      if (res.heroAnim && res.heroAnim.totalFrames > 0) res.heroAnim.goToAndStop(res.heroAnim.totalFrames - 1, true);
+      if (res.scrollAnim && res.scrollAnim.totalFrames > 0) res.scrollAnim.goToAndStop(res.scrollAnim.totalFrames - 1, true);
+    }
   }).catch(function(err){ console.error('Lottie load error', err); });
+}
+
+/* ===== pinned slider: 4 slide + Lottie scroll progress ===== */
+var pin = $('#build'), stp = $$('.st'), rail = $$('#rail i'), hintd = $('#hintd');
+var cur = -1, disp = 0, tgt = 0, lastFrame = -1;
+function pinP(){
+  if (!pin) return 0;
+  var r = pin.getBoundingClientRect(), h = Math.max(1, r.height - innerHeight);
+  return clamp(-r.top / h, 0, 1);
+}
+function ui(p){
+  var a = Math.min(stp.length - 1, Math.floor(p * stp.length + 0.0001));
+  if (a !== cur) {
+    cur = a;
+    stp.forEach(function(el, i){ el.classList.toggle('on', i === a); });
+    rail.forEach(function(r, i){ r.className = i < a ? 'd' : (i === a ? 'c' : ''); });
+    if (hintd) hintd.style.opacity = p > .97 ? 0 : 1;
+  }
+}
+function drawLottie(p){
+  var a = window.__pvkScrollAnim;
+  if (!a || !a.totalFrames) return;
+  var frame = Math.round(clamp(p, 0, 1) * (a.totalFrames - 1));
+  if (frame !== lastFrame) { lastFrame = frame; a.goToAndStop(frame, true); }
+}
+function loop(){
+  tgt = pinP();
+  disp += (tgt - disp) * .12;
+  if (Math.abs(tgt - disp) < .0004) disp = tgt;
+  ui(tgt);
+  drawLottie(disp);
+  requestAnimationFrame(loop);
+}
+if (pin && stp.length) {
+  if (reduce || stat) { ui(.99); loop(); }
+  else loop();
+  addEventListener('scroll', function(){
+    if (document.hidden) { tgt = pinP(); disp = tgt; ui(tgt); drawLottie(disp); }
+  }, {passive:true});
+  $$('[data-slide]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      var idx = +link.getAttribute('data-slide');
+      var r = pin.getBoundingClientRect(), span = Math.max(1, pin.offsetHeight - innerHeight);
+      e.preventDefault();
+      scrollTo({ top: scrollY + r.top + clamp((idx + .08) / stp.length, 0, .97) * span, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  });
 }
 
 /* курсор */
