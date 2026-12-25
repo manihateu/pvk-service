@@ -1,7 +1,7 @@
 export const bodyHtml = `
 <div class="cur" id="cur"></div>
 <header class="hd"><div class="w"><a class="logo" href="#top">ПВК-СЕРВИС</a>
-<nav class="nav"><a href="#about">Кто мы</a><a href="#build">Как работаем</a><a href="#clients">Клиенты</a><a href="#team">Команда</a><a href="#systems">Объекты</a><a href="#objects">Фото</a><a href="#contact">Связь</a></nav>
+<nav class="nav"><a href="#about">Кто мы</a><a href="#build">Как работаем</a><a href="#clients">Клиенты</a><a href="#responsible">Ответственные</a><a href="#systems">Объекты</a><a href="#objects">Фото</a><a href="#contact">Связь</a></nav>
 <a class="tel" href="tel:+79372753785">8 (937) 275-37-85</a></div></header>
 
 <main id="top">
@@ -34,16 +34,36 @@ export const bodyHtml = `
 </div>
 </div></section>
 
-<section class="pin" id="build"><div class="in">
-<div class="tag">Как мы работаем / наш подход</div>
-<div class="pl" id="pl">
-<div class="st"><div class="n">01</div><h3 class="u">Проект</h3><p>Начинаем с расчёта. Решение и оборудование согласуем до закупки.</p><div class="sg"><span>Ставит подпись</span><b>главный инженер проекта</b><i></i></div></div>
-<div class="st"><div class="n">02</div><h3 class="u">Монтаж</h3><p>Монтируем по чертежу. Отклонения согласуем с проектировщиком и фиксируем.</p><div class="sg"><span>Ставит подпись</span><b>руководитель монтажа</b><i></i></div></div>
-<div class="st"><div class="n">03</div><h3 class="u">Пуск</h3><p>Запускаем, настраиваем и испытываем. Только после этого ставим подпись.</p><div class="sg"><span>Ставит подпись</span><b>инженер пусконаладки</b><i></i></div></div>
-<div class="st"><div class="n">04</div><h3 class="u">Сервис</h3><p>После приёмки остаёмся на обслуживании.</p><div class="sg"><span>Ставит подпись</span><b>сервисный инженер</b><i></i></div></div>
+<section class="sec approach" id="build"><div class="w">
+<div class="ey">[ как мы работаем ]</div>
+<h2 class="u">Наш <em>подход</em></h2>
+<p class="approach-lead">Вентиляция — это не комплект оборудования, а система, за которую кто-то отвечает. Поэтому мы ведём объект целиком: от расчёта до подписи в акте и обслуживания после сдачи.</p>
+<div class="approach-grid">
+  <div class="approach-step">
+    <div class="approach-n">01</div>
+    <h3 class="u">Считаем<br>до закупки</h3>
+    <p>Начинаем с задачи и расчёта, а не с прайса. Подбираем решение под объект, согласуем оборудование и фиксируем исходные данные до того, как деньги уходят в железо.</p>
+    <div class="approach-tag">Основа — расчёт</div>
+  </div>
+  <div class="approach-step">
+    <div class="approach-n">02</div>
+    <h3 class="u">Монтируем<br>по проекту</h3>
+    <p>Работаем по чертежам и понятной схеме. Если на объекте всплывает нюанс — не импровизируем молча, а согласуем решение с проектировщиком и фиксируем изменение.</p>
+    <div class="approach-tag">Без сюрпризов на объекте</div>
+  </div>
+  <div class="approach-step">
+    <div class="approach-n">03</div>
+    <h3 class="u">Сдаём<br>после пуска</h3>
+    <p>Запускаем систему, настраиваем режимы и проводим испытания. Считаем объект сданным только когда система реально работает и за это можно подписаться актом.</p>
+    <div class="approach-tag">Результат подтверждён</div>
+  </div>
+  <div class="approach-step">
+    <div class="approach-n">04</div>
+    <h3 class="u">Остаёмся<br>на связи</h3>
+    <p>После сдачи не исчезаем. Помогаем с обслуживанием, сезонной настройкой и вопросами по эксплуатации — чтобы система работала не только в день приёмки.</p>
+    <div class="approach-tag">Сервис после сдачи</div>
+  </div>
 </div>
-<div class="psc"><svg id="ps" viewBox="-340 -350 760 760" role="img" aria-label="Система собирается по этапам"></svg></div>
-<div class="rail" id="rail"><i></i><i></i><i></i><i></i></div><div class="hintd" id="hintd">Дальше по этапам</div>
 </div></section>
 
 <section class="sec clients" id="clients"><div class="w">
@@ -66,48 +86,16 @@ export const bodyHtml = `
 <p class="clients-note">* Логотипы и ссылка на отзывы будут уточнены заказчиком.</p>
 </div></section>
 
-<section class="sec team-cards" id="team"><div class="w">
-<div class="ey">[ команда ]</div>
-<h2 class="u">Команда</h2>
-<div class="tgrid">
-  <article class="tcard">
-    <div class="tcard-photo"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=700&h=900&fit=crop&crop=face,top&auto=format&q=75" alt="Руководитель проекта" loading="lazy"></div>
-    <div class="tcard-body">
-      <div class="tcard-role">Руководство</div>
-      <h3 class="u">Имя Фамилия</h3>
-      <p>Руководит проектами и отвечает за результат перед заказчиком.</p>
-      <div class="tcard-contact"><span>Телефон уточняется</span></div>
-    </div>
-  </article>
-  <article class="tcard">
-    <div class="tcard-photo"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=700&h=900&fit=crop&crop=face,top&auto=format&q=75" alt="Главный инженер" loading="lazy"></div>
-    <div class="tcard-body">
-      <div class="tcard-role">Инженерия</div>
-      <h3 class="u">Имя Фамилия</h3>
-      <p>Расчёт, проектные решения и технический контроль.</p>
-      <div class="tcard-contact"><span>Телефон уточняется</span></div>
-    </div>
-  </article>
-  <article class="tcard">
-    <div class="tcard-photo"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&h=900&fit=crop&crop=face,top&auto=format&q=75" alt="Руководитель монтажа" loading="lazy"></div>
-    <div class="tcard-body">
-      <div class="tcard-role">Монтаж</div>
-      <h3 class="u">Имя Фамилия</h3>
-      <p>Организация монтажа и качество работ на объекте.</p>
-      <div class="tcard-contact"><span>Телефон уточняется</span></div>
-    </div>
-  </article>
-  <article class="tcard">
-    <div class="tcard-photo"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&h=900&fit=crop&crop=face,top&auto=format&q=75" alt="Сервис и сопровождение" loading="lazy"></div>
-    <div class="tcard-body">
-      <div class="tcard-role">Сервис</div>
-      <h3 class="u">Имя Фамилия</h3>
-      <p>Пусконаладка, обслуживание и сопровождение после сдачи.</p>
-      <div class="tcard-contact"><span>Телефон уточняется</span></div>
-    </div>
-  </article>
-</div>
-</div></section>
+<section class="sec responsible" id="responsible"><div class="w">
+<div class="ey">[ ответственность ]</div>
+<h2 class="u">Кто отвечает <em>за результат</em></h2>
+<p class="responsible-lead">За каждым этапом стоит конкретный человек. Не «отдел», не «менеджер перезвонит», а специалист, который принимает решение и отвечает за свой участок работ.</p>
+<div class="pg resp-grid">
+<div class="pp resp-card"><div class="pw"><div class="no">1</div><div class="ph resp-icon"><span>ПРОЕКТ</span></div></div><h3 class="u">Проект</h3><p class="ps">Расчёт, техническое решение и комплектация объекта.</p><div class="resp-person"><b>Главный инженер</b><span>отвечает за проект</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
+<div class="pp resp-card"><div class="pw"><div class="no">2</div><div class="ph resp-icon"><span>МОНТАЖ</span></div></div><h3 class="u">Монтаж</h3><p class="ps">Организация работ на площадке и контроль исполнения.</p><div class="resp-person"><b>Руководитель монтажа</b><span>отвечает за монтаж</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
+<div class="pp resp-card"><div class="pw"><div class="no">3</div><div class="ph resp-icon"><span>ПУСК</span></div></div><h3 class="u">Пуск</h3><p class="ps">Настройка, испытания и сдача системы по акту.</p><div class="resp-person"><b>Инженер ПНР</b><span>отвечает за пусконаладку</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
+<div class="pp resp-card"><div class="pw"><div class="no">4</div><div class="ph resp-icon"><span>СЕРВИС</span></div></div><h3 class="u">Сервис</h3><p class="ps">Сопровождение, обслуживание и связь после сдачи.</p><div class="resp-person"><b>Денис Газеев</b><span>руководитель / контакт по проекту</span></div><a class="resp-phone" href="tel:+79372753785">8 (937) 275-37-85</a></div>
+</div></div></section>
 
 <section class="pr"><div class="w"><h2 class="u">Что мы <em>не делаем</em></h2><div class="prg"><div><i>1</i><b>Не закупаем до расчёта</b><p>Оборудование подбираем после того, как посчитана задача.</p></div><div><i>2</i><b>Не импровизируем на объекте</b><p>Отклонения от чертежа согласуем с проектировщиком.</p></div><div><i>3</i><b>Не сдаём без пуска</b><p>Пуск и испытания обязательны для сдачи.</p></div><div><i>4</i><b>Не говорим туманно</b><p>Что делаем, по каким нормам, в какие сроки. Прямо.</p></div></div></div></section>
 
@@ -115,16 +103,6 @@ export const bodyHtml = `
 <h2 class="u">Типы <em>объектов</em></h2>
 <div class="sl" id="sl"></div>
 </div></section>
-
-<section class="sec" id="people"><div class="w">
-<div class="ey">[ ответственность ]</div>
-<h2 class="u">Кто отвечает <em>за результат</em></h2>
-<div class="pg resp-grid">
-<div class="pp resp-card"><div class="pw"><div class="no">1</div><div class="ph resp-icon"><span>КОМАНДА</span></div></div><h3 class="u">Команда</h3><p class="ps">Общее руководство и координация проекта.</p><div class="resp-person"><b>Денис Газеев</b><span>ответственный</span></div><a class="resp-phone" href="tel:+79372753785">8 (937) 275-37-85</a></div>
-<div class="pp resp-card"><div class="pw"><div class="no">2</div><div class="ph resp-icon"><span>РАБОТА</span></div></div><h3 class="u">Как мы работаем</h3><p class="ps">Технические решения, расчёт и контроль качества.</p><div class="resp-person"><b>Главный инженер</b><span>ответственный (имя уточняется)</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
-<div class="pp resp-card"><div class="pw"><div class="no">3</div><div class="ph resp-icon"><span>СЕРВИС</span></div></div><h3 class="u">Сервис и клиенты</h3><p class="ps">Сопровождение, обслуживание и работа с клиентами.</p><div class="resp-person"><b>Отдел продаж</b><span>ответственный</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
-<div class="pp resp-card"><div class="pw"><div class="no">4</div><div class="ph resp-icon"><span>ПУСК</span></div></div><h3 class="u">Пуск</h3><p class="ps">Пусконаладка, испытания и сдача системы в работу.</p><div class="resp-person"><b>Уточняется</b><span>ответственный (сообщит заказчик)</span></div><a class="resp-phone" href="tel:+79372753785">Телефон уточняется</a></div>
-</div></div></section>
 
 <section class="sec tm" id="work"><div class="w">
 <div class="tm-head">
@@ -166,12 +144,12 @@ export const bodyHtml = `
   </div>
 </div>
 <div class="og" id="og">
-<figure class="a"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&h=700&fit=crop&auto=format&q=70" alt="Сданный объект — коммерческое здание" loading="lazy"></div><figcaption><span>Коммерческий объект</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="b"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&h=700&fit=crop&auto=format&q=70" alt="Сданный объект — здание" loading="lazy"></div><figcaption><span>Общественное здание</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="c"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=900&h=700&fit=crop&auto=format&q=70" alt="Сданный объект — жилой дом" loading="lazy"></div><figcaption><span>Жилой дом</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="d og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&h=700&fit=crop&auto=format&q=70" alt="Сданный объект — офисный объект" loading="lazy"></div><figcaption><span>Офисный объект</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="e og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&h=700&fit=crop&auto=format&q=70" alt="Сданный объект — склад" loading="lazy"></div><figcaption><span>Склад / производство</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="f og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900&h=700&fit=crop&auto=format&q=70" alt="Сданный объект — медицинское учреждение" loading="lazy"></div><figcaption><span>Медицинское учреждение</span><span>Акт сдачи</span></figcaption></figure>
+<figure class="a"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=1200&h=750&fit=crop&auto=format&q=75" alt="Многоквартирный жилой дом — сданный объект вентиляции" loading="lazy"></div><figcaption><span>Жилой многоквартирный дом</span><span>Акт сдачи</span></figcaption></figure>
+<figure class="b"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?w=900&h=700&fit=crop&auto=format&q=75" alt="Подземный паркинг — вентиляция и дымоудаление" loading="lazy"></div><figcaption><span>Паркинг жилого комплекса</span><span>Акт сдачи</span></figcaption></figure>
+<figure class="c"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&h=700&fit=crop&auto=format&q=75" alt="Коммерческое здание — вентиляция сдана" loading="lazy"></div><figcaption><span>Коммерческий объект</span><span>Акт сдачи</span></figcaption></figure>
+<figure class="d og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900&h=700&fit=crop&auto=format&q=75" alt="Учебное заведение — вентиляция" loading="lazy"></div><figcaption><span>Школа / учебный корпус</span><span>Акт сдачи</span></figcaption></figure>
+<figure class="e og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&h=700&fit=crop&auto=format&q=75" alt="Складской объект — вентиляция" loading="lazy"></div><figcaption><span>Склад / производство</span><span>Акт сдачи</span></figcaption></figure>
+<figure class="f og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1400&h=560&fit=crop&auto=format&q=75" alt="Медицинское учреждение — вентиляция" loading="lazy"></div><figcaption><span>Медицинское учреждение</span><span>Акт сдачи</span></figcaption></figure>
 </div>
 <div class="og-actions"><button class="bt k og-more-btn" id="ogMore" type="button">Показать больше</button></div>
 </div></section>

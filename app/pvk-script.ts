@@ -81,20 +81,13 @@ function build(svg,uid,seed){
    else e.g.style.opacity=loc});
   svg.classList.toggle('run',st[2]>.2);svg.classList.toggle('done',st[3]>.7)},
   par:function(mx,my){lay[0].style.transform='translate('+mx*5+'px,'+my*5+'px)';lay[1].style.transform='translate('+mx*11+'px,'+my*11+'px)';lay[2].style.transform='translate('+mx*19+'px,'+my*19+'px)'}}}
-var hs=build($('#hs'),'a',7),ps=build($('#ps'),'b',7);
+var hsEl=$('#hs'); if(hsEl) var hs=build(hsEl,'a',7);
 var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,stat=/[?&]static/.test(location.search);
 /* hero: самосборка при загрузке */
 var hp=0;function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
-if(reduce||stat){hs.set(1)}else{var t0=null;hs.set(0);(function a(ts){if(!t0)t0=ts+500;var k=clamp((ts-t0)/5400,0,1);hs.set(ease(k));if(k<1)requestAnimationFrame(a)})(performance.now())}
-/* прокрутка: сборка системы */
-var pin=$('#build'),stp=$$('.st'),rail=$$('#rail i'),cur=-1,disp=0,tgt=0;
-function pinP(){var r=pin.getBoundingClientRect(),h=r.height-innerHeight+54;return clamp(-r.top/h,0,1)}
-function ui(p){var a=Math.min(3,Math.floor(p*4+.0001));if(a!==cur){cur=a;stp.forEach(function(s,i){s.classList.toggle('on',i===a)})}
- rail.forEach(function(r,i){r.className=i<a?'d':(i===a?'c':'')});$('#hintd').style.opacity=p>.97?0:1}
-function loop(){tgt=pinP();disp+=(tgt-disp)*.12;if(Math.abs(tgt-disp)<.0004)disp=tgt;ps.set(disp);ui(tgt);requestAnimationFrame(loop)}
-if(stat||reduce){ps.set(1);ui(.99)}else loop();
-/* параллакс */
-addEventListener('pointermove',function(e){var mx=e.clientX/innerWidth-.5,my=e.clientY/innerHeight-.5;hs.par(mx,my);if(!(/[?&]nopar/.test(location.search)))ps.par(mx,my);c.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)'},{passive:true});
+if(hs){ if(reduce||stat){hs.set(1)}else{var t0=null;hs.set(0);(function a(ts){if(!t0)t0=ts+500;var k=clamp((ts-t0)/5400,0,1);hs.set(ease(k));if(k<1)requestAnimationFrame(a)})(performance.now())} }
+/* параллакс (только hero-сцена) */
+addEventListener('pointermove',function(e){var mx=e.clientX/innerWidth-.5,my=e.clientY/innerHeight-.5;if(hs) hs.par(mx,my);c.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)'},{passive:true});
 var c=$('#cur');document.addEventListener('mouseover',function(e){c.classList.toggle('g',!!e.target.closest('a,button,summary'))});
 /* лента */
 var tx1='АКТ /// ПОДПИСЬ /// ПЕЧАТЬ /// ',tx2='ПРИНЯТО ТОЛЬКО ПОСЛЕ ИСПЫТАНИЙ. ';
