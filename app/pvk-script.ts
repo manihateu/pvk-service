@@ -113,7 +113,4 @@ var CKL = 'Записываем в акт'; var T = /*TD*/[['ЛПУ и лабо�
 var sl = $('#sl'); sl.innerHTML = T.map(function(t,i){var n=(i<9?'0':'')+(i+1);return '<a class="sr sr-link" href="/'+t[3]+'/" data-promo-link><div class="sr-row"><i>'+n+'</i><span>'+t[0]+'</span><b>↗</b></div></a>'}).join('');
 })();
 
-  /* objects show more */
-  var ogMore = document.getElementById('ogMore');
-  if (ogMore && !ogMore.__bound) { ogMore.__bound = true; ogMore.addEventListener('click', function(){ var og = document.getElementById('og'); if (!og) return; og.classList.add('show-all'); ogMore.style.display = 'none'; }); }
 }

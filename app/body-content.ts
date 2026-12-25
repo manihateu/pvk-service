@@ -22,25 +22,24 @@ export const bodyHtml = `
   <div class="ey">[ кто мы такие ]</div>
   <div class="n">01</div>
   <h2 class="u">Кто мы <em>такие</em></h2>
-  <p class="about-lead">ПВК-Сервис — команда инженеров, монтажников и пусконаладчиков из Ульяновска. С 2007 года проектируем, монтируем и запускаем вентиляцию на объектах, где важны расчёт, ответственность и результат по акту.</p>
+  <p class="about-lead">Инженеры, монтажники и пусконаладчики из Ульяновска. Работаем с 2007 года.</p>
   <div class="about-points">
     <div class="about-point"><b>С 2007 года</b><span>в вентиляции и инженерных системах</span></div>
-    <div class="about-point"><b>Свой штат</b><span>проектировщики, монтаж, ПНР и сервис</span></div>
-    <div class="about-point"><b>Под подпись</b><span>каждый этап фиксируем ответственным лицом</span></div>
+    <div class="about-point"><b>Свой штат</b><span>проектирование, монтаж, ПНР, сервис</span></div>
+    <div class="about-point"><b>Под подпись</b><span>каждый этап фиксируем ответственным</span></div>
   </div>
-  <div class="slide-photo"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&h=1200&fit=crop&crop=faces,entropy&auto=format&q=75" alt="Команда ПВК-Сервис" loading="lazy"><div class="slide-photo-tag"><span>Команда ПВК-Сервис</span><span>Ульяновск</span></div></div>
 </div>
 
 <div class="st" data-slide="1">
   <div class="ey">[ как мы работаем ]</div>
   <div class="n">02</div>
   <h2 class="u">Наш <em>подход</em></h2>
-  <p class="approach-lead">Вентиляция — это не комплект оборудования, а система, за которую кто-то отвечает. Поэтому мы ведём объект целиком: от расчёта до подписи в акте и обслуживания после сдачи.</p>
+  <p class="approach-lead">Ведём объект от расчёта до акта — и остаёмся на связи после сдачи.</p>
   <div class="approach-grid">
-    <div class="approach-step"><div class="approach-n">01</div><h3 class="u">Считаем<br>до закупки</h3><p>Начинаем с задачи и расчёта, а не с прайса. Подбираем решение под объект и фиксируем исходные данные до закупки.</p><div class="approach-tag">Основа — расчёт</div></div>
-    <div class="approach-step"><div class="approach-n">02</div><h3 class="u">Монтируем<br>по проекту</h3><p>Работаем по чертежам. Если на объекте всплывает нюанс, согласуем решение с проектировщиком и фиксируем изменение.</p><div class="approach-tag">Без сюрпризов на объекте</div></div>
-    <div class="approach-step"><div class="approach-n">03</div><h3 class="u">Сдаём<br>после пуска</h3><p>Запускаем систему, настраиваем режимы и проводим испытания. Считаем объект сданным только после акта.</p><div class="approach-tag">Результат подтверждён</div></div>
-    <div class="approach-step"><div class="approach-n">04</div><h3 class="u">Остаёмся<br>на связи</h3><p>Помогаем с обслуживанием, сезонной настройкой и вопросами по эксплуатации после сдачи.</p><div class="approach-tag">Сервис после сдачи</div></div>
+    <div class="approach-step"><div class="approach-n">01</div><h3 class="u">Считаем</h3><p>Расчёт и подбор под задачу — до закупки.</p></div>
+    <div class="approach-step"><div class="approach-n">02</div><h3 class="u">Монтируем</h3><p>По чертежам. Изменения — только по согласованию.</p></div>
+    <div class="approach-step"><div class="approach-n">03</div><h3 class="u">Сдаём</h3><p>Пуск, испытания и подпись в акте.</p></div>
+    <div class="approach-step"><div class="approach-n">04</div><h3 class="u">Сопровождаем</h3><p>Сервис и сезонная настройка после сдачи.</p></div>
   </div>
 </div>
 
@@ -48,29 +47,28 @@ export const bodyHtml = `
   <div class="ey">[ доверие ]</div>
   <div class="n">03</div>
   <h2 class="u">Кто с нами <em>работает</em></h2>
-  <p class="clients-lead">С нами работают застройщики, управляющие компании, учреждения и промышленные объекты. Ниже — часть клиентов (раздел дополняется).</p>
+  <p class="clients-lead">Застройщики, УК, учреждения и промышленные объекты.</p>
   <div class="clogos">
-    <div class="clogo"><span class="clogo-mark">К1</span><span class="clogo-name">Клиент / логотип</span></div>
-    <div class="clogo"><span class="clogo-mark">К2</span><span class="clogo-name">Клиент / логотип</span></div>
-    <div class="clogo"><span class="clogo-mark">К3</span><span class="clogo-name">Клиент / логотип</span></div>
-    <div class="clogo"><span class="clogo-mark">К4</span><span class="clogo-name">Клиент / логотип</span></div>
-    <div class="clogo"><span class="clogo-mark">К5</span><span class="clogo-name">Клиент / логотип</span></div>
-    <div class="clogo"><span class="clogo-mark">К6</span><span class="clogo-name">Клиент / логотип</span></div>
+    <div class="clogo"><span class="clogo-mark">К1</span><span class="clogo-name">Клиент</span></div>
+    <div class="clogo"><span class="clogo-mark">К2</span><span class="clogo-name">Клиент</span></div>
+    <div class="clogo"><span class="clogo-mark">К3</span><span class="clogo-name">Клиент</span></div>
+    <div class="clogo"><span class="clogo-mark">К4</span><span class="clogo-name">Клиент</span></div>
+    <div class="clogo"><span class="clogo-mark">К5</span><span class="clogo-name">Клиент</span></div>
+    <div class="clogo"><span class="clogo-mark">К6</span><span class="clogo-name">Клиент</span></div>
   </div>
   <a class="bt k clients-reviews" href="https://yandex.ru/maps/" target="_blank" rel="noopener noreferrer">Отзывы на Яндексе ↗</a>
-  <p class="clients-note">* Логотипы и ссылка на отзывы будут уточнены заказчиком.</p>
 </div>
 
 <div class="st" data-slide="3">
   <div class="ey">[ ответственность ]</div>
   <div class="n">04</div>
   <h2 class="u">Кто отвечает <em>за результат</em></h2>
-  <p class="responsible-lead">За каждым этапом стоит конкретный человек. Не «отдел», не «менеджер перезвонит», а специалист, который принимает решение и отвечает за свой участок работ.</p>
+  <p class="responsible-lead">За каждым этапом — конкретный специалист.</p>
   <div class="resp-list">
-    <div class="resp-row"><b>Проект</b><span>Главный инженер — расчёт, техническое решение и комплектация</span></div>
-    <div class="resp-row"><b>Монтаж</b><span>Руководитель монтажа — организация работ и контроль исполнения</span></div>
-    <div class="resp-row"><b>Пуск</b><span>Инженер ПНР — настройка, испытания и сдача системы по акту</span></div>
-    <div class="resp-row"><b>Сервис</b><span>Денис Газеев — сопровождение после сдачи · <a href="tel:+79372753785">8 (937) 275-37-85</a></span></div>
+    <div class="resp-row"><b>Проект</b><span>Главный инженер</span></div>
+    <div class="resp-row"><b>Монтаж</b><span>Руководитель монтажа</span></div>
+    <div class="resp-row"><b>Пуск</b><span>Инженер ПНР</span></div>
+    <div class="resp-row"><b>Сервис</b><span>Денис Газеев · <a href="tel:+79372753785">8 (937) 275-37-85</a></span></div>
   </div>
 </div>
 
@@ -129,11 +127,8 @@ export const bodyHtml = `
 <figure class="a"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=1200&h=750&fit=crop&auto=format&q=75" alt="Многоквартирный жилой дом — сданный объект вентиляции" loading="lazy"></div><figcaption><span>Жилой многоквартирный дом</span><span>Акт сдачи</span></figcaption></figure>
 <figure class="b"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?w=900&h=700&fit=crop&auto=format&q=75" alt="Подземный паркинг — вентиляция и дымоудаление" loading="lazy"></div><figcaption><span>Паркинг жилого комплекса</span><span>Акт сдачи</span></figcaption></figure>
 <figure class="c"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&h=700&fit=crop&auto=format&q=75" alt="Коммерческое здание — вентиляция сдана" loading="lazy"></div><figcaption><span>Коммерческий объект</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="d og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900&h=700&fit=crop&auto=format&q=75" alt="Учебное заведение — вентиляция" loading="lazy"></div><figcaption><span>Школа / учебный корпус</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="e og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&h=700&fit=crop&auto=format&q=75" alt="Складской объект — вентиляция" loading="lazy"></div><figcaption><span>Склад / производство</span><span>Акт сдачи</span></figcaption></figure>
-<figure class="f og-more"><div class="ph ph-photo"><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1400&h=560&fit=crop&auto=format&q=75" alt="Медицинское учреждение — вентиляция" loading="lazy"></div><figcaption><span>Медицинское учреждение</span><span>Акт сдачи</span></figcaption></figure>
 </div>
-<div class="og-actions"><button class="bt k og-more-btn" id="ogMore" type="button">Показать больше</button></div>
+<div class="og-actions"><a class="bt k" href="/objects">Показать больше</a></div>
 </div></section>
 
 <section class="sec" id="faq" style="padding-top:20px"><div class="w">
